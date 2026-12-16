@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Garden of Little Wishes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="welcome" id="welcomeScreen">
+    <div class="stars">✦ ˚ ｡⋆</div>
+
+    <h1>The Garden of Little Wishes</h1>
+
+    <p>
+        Some flowers bloom a little late,
+        but they're no less beautiful.
+    </p>
+
+   <div class="garden-gate">
+   <div class="gate left-gate"></div>
+   <div class="gate right-gate"></div>
+   </div>
+ <button id="enterGarden">
+        Enter the garden ✿
+    </button>
+
+    <div class="stars">⋆｡˚ ✦</div>
+</main>
+
+<main class="garden" id="gardenScreen" style="display: none;">
+<audio id="gardenMusic" loop>
+    <source src="The_mountain-dreamy-piano-637783.mp3" type="audio/mpeg">
+</audio>
+<button id="musicToggle" onclick="toggleMusic()">
+    ♫ Turn music on
+</button>
+<div class="moon-glow"></div>
+    <h1>Welcome to your little garden, Anshra ♡</h1>
+
+    <p>
+        A little place filled with flowers,
+        wishes and all the things words can't say.
+    </p>
+
+   <div class="garden-stars">
+    <span>✦</span>
+    <span>·</span>
+    <span>✧</span>
+    <span>·</span>
+    <span>✦</span>
+</div>
+   <div class="seed-box">
+    <p>Choose a little seed to plant 🌱</p>
+    <button onclick="plantFlower('cherry')">🌸 Cherry Blossom</button>
+    <button onclick="plantFlower('lily')">🤍 Lily</button>
+    <button onclick="plantFlower('tulip')">🌷 Tulip</button>
+    <button onclick="plantFlower('lavender')">💜 Lavender</button>
+    <button onclick="plantFlower('daisy')">🌼 Daisy</button>
+</div> 
+   <div class="garden-area">
+<div class="sparkle sparkle1">✦</div>
+<div class="sparkle sparkle2">✧</div>
+<div class="sparkle sparkle3">·</div>
+       <div class="firefly firefly1"></div>
+      <div class="firefly firefly2"></div>
+    <div class="firefly firefly3"></div>   
+    <div class="shared-greenery">
+    <span class="vine-leaf leaf1"></span>
+    <span class="vine-leaf leaf2"></span>
+    <span class="vine-leaf leaf3"></span>
+    <span class="vine-leaf leaf4"></span>
+    <span class="vine-leaf leaf5"></span>
+<span class="vine-leaf leaf6"></span>
+<span class="vine-leaf leaf7"></span>
+<span class="vine-leaf leaf8"></span>
+</div>
+
+  <div class="flower-spot cherry" data-flower="cherry">
+   <div class="blossom cherry-flower">
+    <span class="petal p1"></span>
+    <span class="petal p2"></span>
+    <span class="petal p3"></span>
+    <span class="petal p4"></span>
+    <span class="petal p5"></span>
+    <span class="center"></span>
+    <span class="stamen"></span>
+</div>
+<p>Cherry Blossom</p>
+<p class="flower-message">
+    A little reminder that beautiful things take time to bloom. ♡
+</p>
+</div>
+
+   <div class="flower-spot lily" data-flower="lily">
+    <div class="blossom lily-flower">
+    <span class="lily-petal lp1"></span>
+    <span class="lily-petal lp2"></span>
+    <span class="lily-petal lp3"></span>
+    <span class="lily-petal lp4"></span>
+    <span class="lily-petal lp5"></span>
+    <span class="lily-petal lp6"></span>
+    <span class="lily-center"></span>
+     <span class="lily-stamen"></span>
+     <span class="lily-stamen stamen2"></span>
+    <span class="lily-stamen stamen3"></span>
+</div>
+<p>Lily</p>
+<p class="flower-message">
+    This gift arrived a little late, but never thinks that means you were forgotten. i'm sorry for the delay anshra. you deserved something special, and i hope this little garden makes you smile.♡
+</p>
+</div>
+
+  <div class="flower-spot tulip" data-flower="tulip">
+  <div class="blossom tulip-flower">
+    <span class="tulip-petal tp1"></span>
+    <span class="tulip-petal tp2"></span>
+    <span class="tulip-petal tp3"></span>
+    <span class="tulip-stem"></span>
+    <span class="tulip-leaf tl1"></span>
+    <span class="tulip-leaf tl2"></span>
+</div>
+<p>Tulip</p>
+<p class="flower-message">
+    Never forget how much happiness you bring into the lives around you. ♡
+</p>
+</div>
+   
+   <div class="flower-spot lavender" data-flower="lavender">
+    <div class="blossom lavender-flower">
+    <span class="lavender-stem ls1"></span>
+    <span class="lavender-stem ls2"></span>
+    <span class="lavender-stem ls3"></span>
+    <span class="lavender-leaf ll1"></span>
+    <span class="lavender-leaf ll2"></span>
+</div>
+<p>Lavender</p>
+<p class="flower-message">
+    May your days always be filled with calm, comfort and little joys. ♡
+</p>
+</div>
+
+  <div class="flower-spot daisy" data-flower="daisy">
+   <div class="blossom daisy-flower">
+    <span class="daisy-petal dp1"></span>
+    <span class="daisy-petal dp2"></span>
+    <span class="daisy-petal dp3"></span>
+    <span class="daisy-petal dp4"></span>
+    <span class="daisy-petal dp5"></span>
+    <span class="daisy-petal dp6"></span>
+    <span class="daisy-petal dp7"></span>
+    <span class="daisy-petal dp8"></span>
+    <span class="daisy-center"></span>
+    <span class="daisy-stem"></span>
+    <span class="daisy-leaf"></span>
+</div>
+<p>Daisy</p>
+<p class="flower-message">
+    I hope life gives you a thousand reasons to smile, today and always. ♡
+</p>
+</div>
+
+</div>
+
+    <p class="garden-note" id="gardenMessage">
+    Your garden is waiting to bloom...
+</p>
+</main>
+
+    <script src="script.js"></script>
+</body>
+</html>
